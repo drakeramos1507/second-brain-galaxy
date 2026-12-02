@@ -1,0 +1,9 @@
+{
+  "id": "second-brain-galaxy",
+  "name": "Second Brain Galaxy",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "See your vault as a living 3D galaxy around a ray-traced black hole. Notes are stars, links are light.",
+  "author": "Drake Ramos",
+  "isDesktopOnly": false
+}
